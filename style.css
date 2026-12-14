@@ -94,3 +94,8 @@ small {
   visibility: visible;
   border-color: #e74c3c;
 }
+
+.form-group.error small {
+  visibility: visible;
+  color: #e74c3c;
+}
