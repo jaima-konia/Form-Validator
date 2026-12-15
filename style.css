@@ -90,11 +90,6 @@ small {
   border-color: #2ecc71;
 }
 
-.form-group.error input {
-  visibility: visible;
-  border-color: #e74c3c;
-}
-
 .form-group.error small {
   visibility: visible;
   color: #e74c3c;
